@@ -1,24 +1,24 @@
-# ilk-deneme
+# Pet Care Tracker
 
-Bu depo; **GitHub** iş akışlarını, versiyon kontrol temellerini ve **Antigravity** IDE entegrasyonunu test etmek amacıyla oluşturulmuş bir çalışma alanıdır.
+A lightweight, privacy-first web application to track daily care routines, feeding schedules, and veterinary reminders for your pets. Built with vanilla HTML, CSS, and JavaScript with zero external dependencies.
 
-## Amaç
+## Features
 
-- GitHub arayüzü üzerinden dosya ve dokümantasyon yönetimini deneyimlemek
-- Markdown biçimlendirme kurallarını uygulamak
-- Gelecekteki yapay zeka destekli projeler ve ajan yapılandırmaları (`SKILL.md` / MCP) için temel oluşturmak
+- **Routine Management:** Track feeding, grooming, medication, and vet checkups.
+- **Status & Frequency:** Filter tasks by daily, weekly, or monthly intervals.
+- **Offline Persistence:** All data stays locally in your browser via `localStorage`—no accounts or cloud tracking.
+- **Responsive Layout:** Works cleanly on both desktop and mobile browsers.
 
-## İçerik Yapısı
+## Usage
 
-- `README.md`: Depo hakkında genel bilgilendirme ve yol haritası
+1. Clone or download this repository.
+2. Open `index.html` in any modern web browser.
+3. Add your pet's care tasks and mark them complete as you go.
 
-## Yol Haritası
+## Contributing
 
-- [x] İlk GitHub deposunu oluşturmak
-- [x] `README.md` tanıtım dosyasını düzenlemek
-- [ ] Depoyu yerel çalışma ortamına (Antigravity) bağlamak
-- [ ] İlk deneme dosyalarını veya beceri şablonlarını eklemek
+Contributions, bug reports, and feature suggestions are welcome. Feel free to open an issue or submit a pull request.
 
-## İletişim ve Profil
+## License
 
-Diğer çalışmalarım ve güncellemeler için [GitHub profilimi](https://github.com/krmozgurdmr-beep) ziyaret edebilirsiniz.
+Distributed under the MIT License. See `LICENSE` for more information.
